@@ -65,6 +65,8 @@ body {
     font-size: 300%;
     margin-left: 5%;
     margin-right: 5%;
+    height: 100px;
+    width: 100px;
 }
 #mainHeader a {
     color: #2F4277;
